@@ -24,9 +24,25 @@ html{scroll-behavior:smooth}
 body{margin:0;background:#F7F5F0}
 a{color:#1A1A18}a:hover{color:#7A5E28}
 *{box-sizing:border-box}
+
+.m-call{display:none}
+@media (max-width:700px){
+  .m-hide{display:none!important}
+  section{padding-top:56px!important;padding-bottom:56px!important}
+  section#top{padding-top:48px!important;padding-bottom:48px!important}
+  h1{font-size:46px!important;line-height:1.05!important}
+  h2{font-size:32px!important;line-height:1.1!important}
+  header nav{display:none!important}
+  header > div{padding:16px 20px!important}
+  section p{margin-top:16px}
+  #faq .faq-more{display:none!important}
+  .m-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;justify-content:center;align-items:center;gap:10px;padding:16px;background:#1E2622;color:#F2EFE8;text-decoration:none;font-family:Inter,sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;border-top:1px solid #3A4540}
+  body{padding-bottom:56px}
+}
 </style>
 </head>
 <body>
+<a class="m-call" href="tel:+17875004666">Call 787-500-4666</a>
 <div style="font-family: Inter, system-ui, sans-serif; font-weight: 300; color: #1A1A18; width: 100%; background: #F7F5F0">
 
 <header style="border-bottom: 1px solid #DDD8CE">
@@ -147,7 +163,7 @@ a{color:#1A1A18}a:hover{color:#7A5E28}
 </div>
 </section>
 
-<section id="calendar" style="padding: 128px 32px; background: #1E2622; color: #F2EFE8">
+<section class="m-hide" id="calendar" style="padding: 128px 32px; background: #1E2622; color: #F2EFE8">
 <div style="max-width: 1240px; margin: 0 auto">
 <p style="margin: 0; font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: #C9AE78">The calendar</p>
 <h2 style="margin: 24px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 56px; line-height: 1.05; max-width: 760px">How often each service happens.</h2>
@@ -214,7 +230,7 @@ a{color:#1A1A18}a:hover{color:#7A5E28}
 </div>
 </section>
 
-<section id="specialists" style="padding: 128px 32px">
+<section class="m-hide" id="specialists" style="padding: 128px 32px">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 80px">
 <div style="flex: 1 1 380px; min-width: 0">
 <p style="margin: 0; font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: #7A5E28">Specialists</p>

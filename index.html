@@ -25,9 +25,27 @@ html{scroll-behavior:smooth}
 body{margin:0;background:#F7F5F0}
 a{color:#1A1A18}a:hover{color:#7A5E28}
 *{box-sizing:border-box}
+
+.m-call{display:none}
+@media (max-width:700px){
+  .m-hide{display:none!important}
+  section{padding-top:56px!important;padding-bottom:56px!important}
+  section#top{padding-top:48px!important;padding-bottom:48px!important}
+  h1{font-size:46px!important;line-height:1.05!important}
+  h2{font-size:32px!important;line-height:1.1!important}
+  header nav{display:none!important}
+  header > div{padding:16px 20px!important}
+  section p{margin-top:16px}
+  #faq .faq-more{display:none!important}
+  .m-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;justify-content:center;align-items:center;gap:10px;padding:16px;background:#1E2622;color:#F2EFE8;text-decoration:none;font-family:Inter,sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;border-top:1px solid #3A4540}
+  body{padding-bottom:56px}
+  #membership > div > div:last-child > p:nth-child(n+8){display:none!important}
+  #membership > div{gap:32px!important}
+}
 </style>
 </head>
 <body>
+<a class="m-call" href="tel:+17875004666">Call 787-500-4666</a>
 <div style="font-family: Inter, system-ui, sans-serif; font-weight: 300; color: #1A1A18; width: 100%; background: #F7F5F0">
 
 <header style="border-bottom: 1px solid #DDD8CE">
@@ -61,7 +79,7 @@ a{color:#1A1A18}a:hover{color:#7A5E28}
 </div>
 </section>
 
-<section style="padding: 0 32px 120px">
+<section class="m-hide" style="padding: 0 32px 120px">
 <div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 48px; border-top: 1px solid #DDD8CE; padding-top: 56px">
 <div><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px">Documented</p><p style="margin: 14px 0 0; font-size: 15px; line-height: 1.75; color: #4A4741">Dated photographs and video at every visit, so a change is noticed before it becomes damage.</p></div>
 <div><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px">Island-wide</p><p style="margin: 14px 0 0; font-size: 15px; line-height: 1.75; color: #4A4741">From San Juan to Rincón, Ponce to Fajardo. Visits are planned by region by someone who knows the area.</p></div>
@@ -70,7 +88,7 @@ a{color:#1A1A18}a:hover{color:#7A5E28}
 </div>
 </section>
 
-<section id="clients" style="padding: 0 32px 128px">
+<section class="m-hide" id="clients" style="padding: 0 32px 128px">
 <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 80px">
 <div style="flex: 1 1 380px; min-width: 0">
 <p style="margin: 0; font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: #7A5E28">Who we serve</p>
@@ -112,7 +130,7 @@ a{color:#1A1A18}a:hover{color:#7A5E28}
 </div>
 </section>
 
-<section style="padding: 0 32px 128px">
+<section class="m-hide" style="padding: 0 32px 128px">
 <div style="max-width: 1240px; margin: 0 auto; border-top: 1px solid #DDD8CE; padding-top: 72px">
 <p style="margin: 0; font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: #7A5E28">Beginning</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 48px; margin-top: 40px">
@@ -161,7 +179,7 @@ a{color:#1A1A18}a:hover{color:#7A5E28}
 <h2 style="margin: 24px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 56px; line-height: 1.05">All of Puerto Rico, by region.</h2>
 <p style="margin: 28px 0 0; font-size: 15px; line-height: 1.75; color: #4A4741; max-width: 420px">Travel is included. Remote mountain or rural properties may carry a travel fee, always quoted before you begin.</p>
 </div>
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column">
+<div class="m-hide" style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 20px 0; border-top: 1px solid #DDD8CE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">San Juan</span><span style="font-size: 14px; color: #6B6760">Condado · Isla Verde · Guaynabo · Carolina</span></div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 20px 0; border-top: 1px solid #DDD8CE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">North</span><span style="font-size: 14px; color: #6B6760">Dorado · Vega Baja · Manatí · Arecibo</span></div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding: 20px 0; border-top: 1px solid #DDD8CE"><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px">East</span><span style="font-size: 14px; color: #6B6760">Río Grande · Luquillo · Fajardo · Ceiba · Palmas del Mar</span></div>
@@ -172,7 +190,7 @@ a{color:#1A1A18}a:hover{color:#7A5E28}
 </div>
 </section>
 
-<section style="padding: 0 32px 128px">
+<section class="m-hide" style="padding: 0 32px 128px">
 <div style="max-width: 1240px; margin: 0 auto; border-top: 1px solid #DDD8CE; padding-top: 72px; display: flex; flex-wrap: wrap; gap: 80px">
 <div style="flex: 1 1 380px; min-width: 0">
 <p style="margin: 0; font-size: 11px; letter-spacing: 0.32em; text-transform: uppercase; color: #7A5E28">Discretion and limits</p>
@@ -209,22 +227,22 @@ a{color:#1A1A18}a:hover{color:#7A5E28}
 <p style="margin: 12px 0 0; font-size: 15px; line-height: 1.75; color: #4A4741">By WhatsApp and PDF within two hours of each visit, with a private folder holding your full history. Anything urgent comes as a phone call first.</p>
 </div>
 
-<div style="border-top: 1px solid #DDD8CE; padding: 28px 0">
+<div class="faq-more" style="border-top: 1px solid #DDD8CE; padding: 28px 0">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px">Who pays the vendors?</p>
 <p style="margin: 12px 0 0; font-size: 15px; line-height: 1.75; color: #4A4741">You approve each job and pay the vendor directly at cost. We add no fees or markups, and we never accept commissions.</p>
 </div>
 
-<div style="border-top: 1px solid #DDD8CE; padding: 28px 0">
+<div class="faq-more" style="border-top: 1px solid #DDD8CE; padding: 28px 0">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px">What if something happens while I am away?</p>
 <p style="margin: 12px 0 0; font-size: 15px; line-height: 1.75; color: #4A4741">We call you immediately. If we cannot reach you, we follow the emergency plan and spending limit you set at the start.</p>
 </div>
 
-<div style="border-top: 1px solid #DDD8CE; padding: 28px 0">
+<div class="faq-more" style="border-top: 1px solid #DDD8CE; padding: 28px 0">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px">Do you manage rentals or Airbnb?</p>
 <p style="margin: 12px 0 0; font-size: 15px; line-height: 1.75; color: #4A4741">No. Rentals in Puerto Rico require a licensed real estate broker. We can recommend one and continue caring for the house.</p>
 </div>
 
-<div style="border-top: 1px solid #DDD8CE; padding: 28px 0">
+<div class="faq-more" style="border-top: 1px solid #DDD8CE; padding: 28px 0">
 <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px">Can I cancel?</p>
 <p style="margin: 12px 0 0; font-size: 15px; line-height: 1.75; color: #4A4741">Yes. After the first three months, with 30 days notice. Your keys are returned with a signed receipt.</p>
 </div>
